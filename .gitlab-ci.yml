@@ -379,7 +379,7 @@ sign:macos:
   # while it runs and downloads nothing from the network - before, that was an
   # `apk add` and a download from github.
   # renovate: datasource=docker depName=registry.ole-hartwig.eu/devops/images/code-signing
-  image: registry.ole-hartwig.eu/devops/images/code-signing:1.5.6@sha256:23ccdeecdd515e69ac78967397ac26b3c5fac26d33e97ee2c901602bbfef8d5b
+  image: registry.ole-hartwig.eu/devops/images/code-signing:1.5.7@sha256:757c61808935c9e7a7871129f60608528d5ce2e0c3c9daaf9aaa4939e3fdd593
   tags: [az1a]
   needs:
     - build:macos-arm64
