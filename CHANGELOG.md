@@ -1,3 +1,39 @@
+## [1.6.36](https://git.ole-hartwig.eu/development/s3mail/s3mail/compare/v1.6.35...v1.6.36) (2026-12-09)
+
+### :bug: Fixes
+
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/golang to v1.27.5 ([6d6afec](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/6d6afec31ee6a104a7185d621f8cb84c1c4736e7))
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.5.12 ([b2b2f40](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/b2b2f401b7dcbcef622e321cba481d6e95223739))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.5.11 ([05afedf](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/05afedf1c6f8923b388a7083f78f0eeab6244fea))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.5.10 ([4369f80](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/4369f80afa14839e4335f3a703e3e6f9c49e36d5))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.5.9 ([bded496](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/bded496428b808fd5ee62508a1606832f10225ca))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.5.7 ([7e487b1](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/7e487b1f7a4ffa434be2ba66cf7fae01c1457075))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.5.6 ([c3d9702](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/c3d97029f92fc1c1688f92143200442e52c3dee2))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.5.5 ([73ad79e](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/73ad79ed106e3d81f130572c5e5fd63abb3a811b))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.319 ([e03de44](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/e03de44fc09367a4bd486c31d31b9a705ae7e953))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.318 ([d345754](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/d3457546c97fadaf5fd3938566b70f0d797e7016))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.308 ([df4ce92](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/df4ce92618aa4bfe4389ae53780c4ea2d3ffc839))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.299 ([9ae6859](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/9ae6859a17dd2fd140ef25d95b69df24ce27f70b))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.288 ([819065f](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/819065ff5f14d8b16bf66790dd6b041cc114ea84))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.276 ([d01b1be](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/d01b1be354676207422dec00235854db6a718f43))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.267 ([27fa1a3](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/27fa1a32d2f081226eccd4dc8d5a861ea2981c23))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.255 ([6febb70](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/6febb700041a7c19de6ec1eb73219d5ebea3c0b8))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.246 ([45abe05](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/45abe05a215ee678e64d84698c340190115e0077))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.245 ([8541669](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/8541669e7e9540fd3ff7f16c9c04d0382a4d2802))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.236 ([04e6ff4](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/04e6ff46458b0ea8d37679bbbdd7dea77a2c3219))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.223 ([16badc8](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/16badc83a11c5234652e0840111a81da5c926a03))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.222 ([f632cdb](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/f632cdb90b41996a0836a535c5a03abbfe10f193))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.216 ([787817d](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/787817de5346b7bdf0b7c9ae110984285ec5e566))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.215 ([643ce9f](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/643ce9f7d79c4249e2d91d7012230b7abfa3f4ef))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.196 ([6f1d71e](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/6f1d71e9f2b75ae87896417d28567649a4cfa0c3))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.179 ([2a74bc1](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/2a74bc1b3f226bd1faac6b0929f3d684e9244b50))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.168 ([1c14e9d](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/1c14e9d991bd067883b52410e54c1b7a9730c6cd))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.167 ([8fbc5cc](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/8fbc5cc164cbe5cec7ae672be6c6f0a1ef13d923))
+* **deps:** update registry.ole-hartwig.eu/devops/images/code-signing docker tag to v1.4.159 ([6287ba0](https://git.ole-hartwig.eu/development/s3mail/s3mail/commit/6287ba07ec754372b5cf5bd6d05b5665111cac26))
+
 ## [1.6.35](https://git.ole-hartwig.eu/development/s3mail/s3mail/compare/v1.6.12...v1.6.35) (2026-11-16)
 
 ### :bug: Fixes
