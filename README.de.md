@@ -613,9 +613,14 @@ gebaut hat:
 
 ```bash
 cosign verify-blob --key <öffentlicher-Schlüssel> \
+  --signature-digest-algorithm=sha384 \
   --signature SHA256SUMS.sig --insecure-ignore-tlog=true SHA256SUMS
 sha256sum -c SHA256SUMS
 ```
+
+Der Schlüssel ist ECDSA P-384 und signiert den SHA-384-Hash. Ohne
+`--signature-digest-algorithm=sha384` rechnet cosign mit SHA-256 und meldet
+eine gültige Signatur als ungültig.
 
 Für macOS ist das die zweite Absicherung neben der Notarisierung; für Windows
 und Linux, wo im Paket selbst keine Signatur steckt, ist es die einzige.
