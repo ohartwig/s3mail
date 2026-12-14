@@ -74,9 +74,12 @@ include:
   # verifies its own signature before leaving the job. A second route to the same
   # key would be a second way to use it wrongly.
   #
-  # The rolling major: build-provenance is a catalogue project, so @2 resolves
-  # to its newest 2.x release.
-  - component: ${CI_SERVER_HOST}/devops/ci-cd-components/build-provenance/sign-artifact@2
+  # The rolling major: build-provenance is a catalogue project, so @4 resolves
+  # to its newest 4.x release. Not @2: the signing key is P-384 since
+  # 2026-12-04, and the 2.x line reads the signature back with SHA-256 and the
+  # image's cosign 2.4 -- v1.6.36 to v1.6.39 signed correctly and then failed
+  # as "invalid signature".
+  - component: ${CI_SERVER_HOST}/devops/ci-cd-components/build-provenance/sign-artifact@4
     inputs:
       stage: release
       artifact-file: SHA256SUMS
