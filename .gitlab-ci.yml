@@ -110,19 +110,17 @@ include:
   # signature. Nothing is built twice - a macOS package built on GitHub would
   # be an unsigned one under the same name.
   #
-  # GITHUB_MIRROR_TOKEN is a fine-grained token with contents:write on the
-  # mirror repository, the one stored secret about publishing this project.
+  # The push token is a GitHub App installation token minted per job by
+  # OpenBao (token-source openbao); nothing is stored in GitLab.
   - component: ${CI_SERVER_HOST}/devops/ci-cd-components/extension-clean-export/github-mirror@1
     inputs:
       stage: .post
       mirror-target: 'ohartwig/s3mail'
-      mirror-token-var: 'GITHUB_MIRROR_TOKEN'
+      token-source: openbao
       strip-paths: ['CLAUDE.md', '.claude', '.gitlab']
       keep-tags: 'v*'
       prune: 'true'
       rules-config:
-        - if: $GITHUB_MIRROR_TOKEN == null
-          when: never
         # push, and web: a run started by hand on main mirrors too - the
         # first fill of the repository on GitHub was exactly that.
         - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api")
@@ -131,7 +129,7 @@ include:
     inputs:
       stage: .post
       release-target: 'ohartwig/s3mail'
-      release-token-var: 'GITHUB_MIRROR_TOKEN'
+      token-source: openbao
       assets: ['dist/*.zip', 'dist/*.sha256', 'SHA256SUMS', 'SHA256SUMS.sig']
       # The same install paragraph release:footer appends here.
       notes-footer-file: '.gitlab/release-footer.md'
@@ -147,8 +145,6 @@ include:
         - job: sign:artifact:SHA256SUMS
           optional: true
       rules-config:
-        - if: $GITHUB_MIRROR_TOKEN == null
-          when: never
         - if: $CI_COMMIT_TAG =~ /^v[0-9]+\.[0-9]+\.[0-9]+$/
 
 
