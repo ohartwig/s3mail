@@ -46,7 +46,7 @@ import (
 // beside the code instead of inside it.
 //
 // The boundary is what makes this safe rather than trusting - see
-// mail/devices.tf in koh-infra. Whatever policy is written here, a device can
+// the infrastructure code. Whatever policy is written here, a device can
 // never exceed it, so this call cannot grant more than the access it runs
 // under already has.
 func (a *Wizard) Device(ctx context.Context, d Data) (map[string]any, error) {

@@ -9,7 +9,7 @@ import (
 )
 
 // The real mailbox policy the way IAM delivers it: url-encoded, actions
-// sometimes as a list, sometimes single. If the cut changes in koh-infra, it shows up here.
+// sometimes as a list, sometimes single. If the cut changes in the infrastructure code, it shows up here.
 const mailboxPolicy = `{
   "Version": "2012-10-17",
   "Statement": [

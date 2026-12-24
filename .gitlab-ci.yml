@@ -29,7 +29,7 @@ include:
   # release in the release stage -- with the job token, which starts no
   # pipeline. Signing, manifest, upload and links stay on the TAG pipeline,
   # because the code-signing role's OIDC trust is scoped to ref_type:tag
-  # (koh-infra gitlab/code-signing.tf, deliberately); tag-pipeline therefore
+  # (in the infrastructure code, deliberately); tag-pipeline therefore
   # has the release trigger this project on the tag it just cut, and those
   # jobs run exactly as they did when the tag pipeline came from a push.
   #
@@ -398,7 +398,8 @@ sign:macos:
   # search out.
   variables:
     AWS_DEFAULT_REGION: eu-north-1
-    AWS_ROLE_ARN: arn:aws:iam::714476370938:role/gitlab-ci-code-signing-role
+    # A protected project variable: set on tags only, which is where it is used.
+    AWS_ROLE_ARN: $CODE_SIGNING_ROLE_ARN
     AWS_WEB_IDENTITY_TOKEN_FILE: /tmp/gitlab_oidc_token
     # rcodesign uploads to Apple's notary bucket in us-west-2 with its own
     # AWS SDK, which ignores HTTPS_PROXY; the plain S3 name has no IPv6 and
@@ -429,6 +430,7 @@ sign:macos:
         # before: on a branch there is no role to assume - the trust policy
         # allows tags only - and AWS then refuses, entirely correctly. A check
         # that kills the job would be a poor check.
+        [ -n "$AWS_ROLE_ARN" ] || { echo "CODE_SIGNING_ROLE_ARN is not set"; exit 1; }
         aws sts get-caller-identity
         aws secretsmanager get-secret-value --secret-id koh-code-signing/apple-developer-id-p12 \
           --query SecretString --output text | base64 -d > /tmp/id.p12

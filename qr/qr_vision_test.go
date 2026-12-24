@@ -39,9 +39,9 @@ func TestAppleCanReadWhatWeWrote(t *testing.T) {
 		// The real thing: a setup payload with both platform application ARNs.
 		`{"bucket":"koh-findready-mail","prefix":"mail/ole/","region":"eu-north-1",` +
 			`"from":"ole@findready.ai","label":"Ole","accessKey":"","secret":"",` +
-			`"pushApps":{"development":"arn:aws:sns:eu-north-1:714476370938:app/APNS_SANDBOX/s3mail-ios-sandbox",` +
-			`"production":"arn:aws:sns:eu-north-1:714476370938:app/APNS/s3mail-ios-production"},` +
-			`"pushTopic":"arn:aws:sns:eu-north-1:714476370938:koh-mail-ole-push"}`,
+			`"pushApps":{"development":"arn:aws:sns:eu-north-1:123456789012:app/APNS_SANDBOX/s3mail-ios-sandbox",` +
+			`"production":"arn:aws:sns:eu-north-1:123456789012:app/APNS/s3mail-ios-production"},` +
+			`"pushTopic":"arn:aws:sns:eu-north-1:123456789012:koh-mail-ole-push"}`,
 		// Umlauts, because the payload carries names and labels.
 		`{"label":"Ole Hartwig – Geschäftlich","from":"post@ole-hartwig.eu"}`,
 		// One byte, and a length that lands exactly on a version boundary.
