@@ -29,7 +29,7 @@ include:
   # release in the release stage -- with the job token, which starts no
   # pipeline. Signing, manifest, upload and links stay on the TAG pipeline,
   # because the code-signing role's OIDC trust is scoped to ref_type:tag
-  # (koh-infra gitlab/code-signing.tf, deliberately); tag-pipeline therefore
+  # (in the infrastructure code, deliberately); tag-pipeline therefore
   # has the release trigger this project on the tag it just cut, and those
   # jobs run exactly as they did when the tag pipeline came from a push.
   #

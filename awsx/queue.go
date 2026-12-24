@@ -83,7 +83,7 @@ func (q *Queue) Wait(ctx context.Context) (int, []string, error) {
 }
 
 // ObjectKey reads the S3 key out of an SES receipt notification. The
-// subscription delivers raw (koh-infra mail/notify.tf), so the body is the SES
+// subscription delivers raw (set in the infrastructure code), so the body is the SES
 // JSON itself; an SNS envelope around it is unwrapped as well, so a
 // subscription without raw delivery does not silently fall back to listing.
 // Anything else yields "".

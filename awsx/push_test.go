@@ -15,7 +15,7 @@ import (
 // every launch, each of them a subscriber on the topic, and the phone buzzes
 // once per launch it has ever had.
 func TestTheExistingEndpointIsReadOutOfTheError(t *testing.T) {
-	const arn = "arn:aws:sns:eu-north-1:714476370938:endpoint/APNS_SANDBOX/s3mail-ios-sandbox/abc-123"
+	const arn = "arn:aws:sns:eu-north-1:123456789012:endpoint/APNS_SANDBOX/s3mail-ios-sandbox/abc-123"
 	err := &types.InvalidParameterException{
 		Message: aws.String("Invalid parameter: Token Reason: Endpoint " + arn +
 			" already exists with the same Token, but different attributes."),

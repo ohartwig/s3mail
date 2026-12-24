@@ -19,7 +19,7 @@ import (
 // Letting a device in, without anybody opening the AWS console.
 //
 // The mailbox access may create users under its own device path, and only with
-// a permissions boundary attached - see mail/devices.tf in koh-infra, where the
+// a permissions boundary attached - see the infrastructure code, where the
 // reasoning lives. Everything here works inside that: it cannot create a user
 // with more rights than the boundary allows, and it cannot take the boundary
 // off afterwards, because the right to do so was not granted.
