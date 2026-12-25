@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "id": "AWS-0132",
+      "job": "config:scan",
+      "path": "deploy/s3mail.json",
+      "reason": "Accepted until the date below: the self-deploy template encrypts the mail bucket with the key Amazon manages (SSE-S3, AES256), not with a customer-managed KMS key. An own key costs extra per mailbox every month and needs grants for SES and every reader, for a bucket one person uses. Public access is blocked and the only reader is one narrow IAM user.",
+      "until": "2027-06-18"
+    }
+  ]
+}
